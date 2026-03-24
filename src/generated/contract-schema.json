@@ -1,0 +1,56 @@
+{
+  "contract": "math",
+  "generatedAt": "2026-03-24T18:37:02.357Z",
+  "methods": [
+    {
+      "name": "addnumbers",
+      "label": "addnumbers",
+      "description": "Auto-generated form for addnumbers",
+      "inputs": [
+        {
+          "name": "x",
+          "type": "u64",
+          "rawType": "u64",
+          "label": "x",
+          "placeholder": "Enter x"
+        },
+        {
+          "name": "y",
+          "type": "u64",
+          "rawType": "u64",
+          "label": "y",
+          "placeholder": "Enter y"
+        }
+      ],
+      "output": {
+        "type": "u64",
+        "rawType": "u64"
+      }
+    },
+    {
+      "name": "subtractnumbers",
+      "label": "subtractnumbers",
+      "description": "Auto-generated form for subtractnumbers",
+      "inputs": [
+        {
+          "name": "a",
+          "type": "u64",
+          "rawType": "u64",
+          "label": "a",
+          "placeholder": "Enter a"
+        },
+        {
+          "name": "b",
+          "type": "u64",
+          "rawType": "u64",
+          "label": "b",
+          "placeholder": "Enter b"
+        }
+      ],
+      "output": {
+        "type": "u64",
+        "rawType": "u64"
+      }
+    }
+  ]
+}
